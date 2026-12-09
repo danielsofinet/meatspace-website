@@ -34,7 +34,7 @@ ffmpeg -i SOURCE.mp4 -vf fps=30 -c:v libx264 -preset slow -crf 23 -maxrate 5M -b
 ## Swapping placeholder art
 
 - **Feature cards**: replace the files in `assets/img/cards/` (1600 x 900 JPG; keep the names or edit `index.html`).
-  `explore.jpg` is a real in-game shot and `world.jpg` is the Visit Meatspace poster. The rest are placeholders.
+  Every card is a short muted video (`.mp4`) with a `.webp` poster frame.
 - **Gallery** ("Postcards from Meatspace"): `assets/img/gallery/g-1..6.webp`, stills from the intro. Any aspect
   ratio works (masonry columns).
 
