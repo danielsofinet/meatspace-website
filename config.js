@@ -31,7 +31,7 @@ window.MEATSPACE = {
 
   socials: {
     youtube: "",
-    discord: "",
+    discord: "https://discord.gg/S8AvUj4vhx",
     x: "",
   },
 };
